@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+</head>
+
+<body>
+    <h2>Javasctipt</h2>
+    <p>JavaScript is a programming language used to make web pages interactive and dynamic.</p>
+    <p id="details"></p>
+
+    <script>
+        class Phone {
+            constructor(brand) {
+                this.brand = brand;
+            }
+
+            present() {
+                return 'I have a phone from ' + this.brand;
+            }
+        }
+
+        class Model extends Phone {
+            constructor(brand, model) {
+                super(brand);
+                this.model = model;
+            }
+
+            show() {
+                return this.present() + ', it is a ' + this.model;
+            }
+        }
+
+        let myPhone = new Model("apple", "Iphone 17 pro");
+        document.getElementById("details").innerHTML = myPhone.show();
+    </script>
+</body>
+
+</html>
